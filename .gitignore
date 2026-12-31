@@ -7,8 +7,8 @@
 [Tt]EMP
 *.exe
 *.EXE
+*.dll
 README.TXT
 RUN.BAT
 SHINOBIX_PAL.bin
 SHINOBIX_PAL.cue
-PAL.EXE
