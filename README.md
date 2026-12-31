@@ -4,9 +4,7 @@ Shinobi-X: Shin Shinobi Den (Saturn) PlayStation port
 A port of Shinobi-X: Shin Shinobi Den (Saturn, 1995) to Sony PlayStation. Currently only PAL systems are supported. If someone can get this working and tested on NTSC-U/C and NTSC-J systems, then that would be appreciated.
 
 New features:
-
 *Save progress
-
 *True transparency for water
 
 Requirements:
