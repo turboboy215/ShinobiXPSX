@@ -1,0 +1,12 @@
+## Visual Studio build output and user files (from GitHub's VisualStudio.gitignore)
+[Cc]converted/
+[Dd]ATA/
+[Ee]xtracted/
+[Cc]converted/
+[Ll]ICENSE
+[Mm]ovies
+[Tt]EMP
+README.TXT
+RUN.BAT
+SHINOBIX_PAL.bin
+SHINOBIX_PAL.cue

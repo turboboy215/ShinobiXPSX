@@ -1,0 +1,1684 @@
+{
+ "0,0": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V00_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,1": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V01_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,2": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V02_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -12.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,3": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V03_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,4": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V04_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,5": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   57
+  ],
+  "zones": [
+   {
+    "file": "V05_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,6": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   69
+  ],
+  "zones": [
+   {
+    "file": "V06_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,7": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   59
+  ],
+  "zones": [
+   {
+    "file": "V07_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,8": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   59
+  ],
+  "zones": [
+   {
+    "file": "V08_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,9": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   59
+  ],
+  "zones": [
+   {
+    "file": "V09_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,10": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   59
+  ],
+  "zones": [
+   {
+    "file": "V10_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,11": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   41,
+   43,
+   45,
+   47,
+   48,
+   49,
+   52,
+   53,
+   55,
+   56,
+   59,
+   60,
+   64,
+   67,
+   69,
+   76,
+   79,
+   81
+  ],
+  "zones": [
+   {
+    "file": "V11_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,12": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   24,
+   33,
+   35,
+   38,
+   40,
+   43,
+   45,
+   47,
+   48,
+   52,
+   53,
+   55,
+   59,
+   60,
+   65,
+   67,
+   69,
+   71,
+   72,
+   74,
+   76
+  ],
+  "zones": [
+   {
+    "file": "V12_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,13": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   57,
+   60,
+   64
+  ],
+  "zones": [
+   {
+    "file": "V13_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,14": {
+  "bend": 12,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V14_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,15": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   53,
+   64
+  ],
+  "zones": [
+   {
+    "file": "V15_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,16": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   55,
+   60
+  ],
+  "zones": [
+   {
+    "file": "V16_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,17": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   50,
+   55
+  ],
+  "zones": [
+   {
+    "file": "V17_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "0,18": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   48
+  ],
+  "zones": [
+   {
+    "file": "V18_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,0": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   36,
+   40,
+   42,
+   46
+  ],
+  "zones": [
+   {
+    "file": "V00_L0.WAV",
+    "low": 0,
+    "high": 36,
+    "db": -3.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 0
+   },
+   {
+    "file": "V00_L1.WAV",
+    "low": 40,
+    "high": 40,
+    "db": -3.375,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 0
+   },
+   {
+    "file": "V00_L2.WAV",
+    "low": 42,
+    "high": 42,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 0
+   },
+   {
+    "file": "V00_L3.WAV",
+    "low": 46,
+    "high": 46,
+    "db": -12.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 0
+   }
+  ]
+ },
+ "1,1": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   39,
+   49
+  ],
+  "zones": []
+ },
+ "1,2": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   33,
+   47,
+   48
+  ],
+  "zones": [
+   {
+    "file": "V02_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,3": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   75,
+   79,
+   82,
+   84,
+   88,
+   91,
+   95
+  ],
+  "zones": [
+   {
+    "file": "V03_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 4,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,4": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   44,
+   61,
+   66,
+   67
+  ],
+  "zones": [
+   {
+    "file": "V04_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 4,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,5": {
+  "bend": 2,
+  "fm": true,
+  "keys": [
+   45,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   83,
+   84,
+   86,
+   88
+  ],
+  "zones": [
+   {
+    "file": "V05_FM_K045.WAV",
+    "low": 0,
+    "high": 47,
+    "db": -17.23381142022745,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K052.WAV",
+    "low": 48,
+    "high": 54,
+    "db": -17.23357947277276,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K057.WAV",
+    "low": 55,
+    "high": 59,
+    "db": -17.233671970299792,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K062.WAV",
+    "low": 60,
+    "high": 64,
+    "db": -17.23343994554417,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K067.WAV",
+    "low": 65,
+    "high": 69,
+    "db": -17.225926598052066,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K072.WAV",
+    "low": 70,
+    "high": 74,
+    "db": -17.17868530026341,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K077.WAV",
+    "low": 75,
+    "high": 79,
+    "db": -17.044386361464024,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K082.WAV",
+    "low": 80,
+    "high": 85,
+    "db": -16.84877308500986,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V05_FM_K087.WAV",
+    "low": 86,
+    "high": 127,
+    "db": -16.340847855113093,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,6": {
+  "bend": 2,
+  "fm": true,
+  "keys": [
+   60,
+   65,
+   66,
+   67,
+   68,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   92,
+   93
+  ],
+  "zones": [
+   {
+    "file": "V06_FM_K060.WAV",
+    "low": 0,
+    "high": 62,
+    "db": -13.69175678942145,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K067.WAV",
+    "low": 63,
+    "high": 69,
+    "db": -13.650978001042093,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K072.WAV",
+    "low": 70,
+    "high": 74,
+    "db": -13.65960545677331,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K077.WAV",
+    "low": 75,
+    "high": 79,
+    "db": -13.663252851786744,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K082.WAV",
+    "low": 80,
+    "high": 84,
+    "db": -13.339466216849768,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K087.WAV",
+    "low": 85,
+    "high": 90,
+    "db": -13.044568545545193,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V06_FM_K093.WAV",
+    "low": 91,
+    "high": 127,
+    "db": -12.958576271774277,
+    "pan": 0,
+    "reverb": 1,
+    "attack": 0,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,7": {
+  "bend": 12,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V07_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 5,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,8": {
+  "bend": 2,
+  "fm": true,
+  "keys": [],
+  "zones": []
+ },
+ "1,9": {
+  "bend": 2,
+  "fm": true,
+  "keys": [],
+  "zones": []
+ },
+ "1,10": {
+  "bend": 2,
+  "fm": true,
+  "keys": [],
+  "zones": []
+ },
+ "1,11": {
+  "bend": 2,
+  "fm": true,
+  "keys": [],
+  "zones": []
+ },
+ "1,12": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   63,
+   65,
+   67,
+   68,
+   69,
+   70,
+   72,
+   74,
+   75,
+   77,
+   79,
+   80,
+   84,
+   86
+  ],
+  "zones": [
+   {
+    "file": "V12_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 5,
+    "attack": 7.9,
+    "decay": 26666.666666666664,
+    "to": 0.0,
+    "sustain": 2.1670428893905194,
+    "release": 139.1304347826087
+   }
+  ]
+ },
+ "1,13": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   43,
+   44,
+   53,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   74,
+   76,
+   77,
+   81
+  ],
+  "zones": [
+   {
+    "file": "V13_L0.WAV",
+    "low": 53,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 7,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V13_L1.WAV",
+    "low": 0,
+    "high": 52,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 6,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "1,14": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   44,
+   49,
+   51,
+   52,
+   53,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   73,
+   74,
+   75,
+   76,
+   80
+  ],
+  "zones": [
+   {
+    "file": "V14_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -6.0,
+    "pan": 0,
+    "reverb": 5,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 34.285714285714285,
+    "release": 53.333333333333336
+   }
+  ]
+ },
+ "1,15": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   48,
+   50,
+   51,
+   52,
+   53,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   62,
+   64,
+   65,
+   67,
+   69,
+   70,
+   71,
+   72,
+   76,
+   77,
+   81
+  ],
+  "zones": [
+   {
+    "file": "V15_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 2,
+    "attack": 0,
+    "decay": 282.3529411764706,
+    "to": 0.0,
+    "sustain": 12.972972972972974,
+    "release": 4363.636363636364
+   }
+  ]
+ },
+ "1,16": {
+  "bend": 2,
+  "fm": true,
+  "keys": [
+   52,
+   55,
+   57,
+   58,
+   60,
+   62,
+   64,
+   65,
+   66,
+   67,
+   69,
+   70,
+   72,
+   74,
+   76,
+   79,
+   81
+  ],
+  "zones": [
+   {
+    "file": "V16_FM_K054.WAV",
+    "low": 0,
+    "high": 56,
+    "db": -11.268901393812428,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V16_FM_K059.WAV",
+    "low": 57,
+    "high": 61,
+    "db": -11.26826657723889,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V16_FM_K064.WAV",
+    "low": 62,
+    "high": 66,
+    "db": -11.269419049470857,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V16_FM_K069.WAV",
+    "low": 67,
+    "high": 71,
+    "db": -11.251470309663247,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V16_FM_K074.WAV",
+    "low": 72,
+    "high": 77,
+    "db": -11.217799931809518,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   },
+   {
+    "file": "V16_FM_K080.WAV",
+    "low": 78,
+    "high": 127,
+    "db": -10.986070863876574,
+    "pan": 0,
+    "reverb": 3,
+    "attack": 0,
+    "decay": 34.285714285714285,
+    "to": 3.0,
+    "sustain": 3.2432432432432434,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "2,0": {
+  "bend": 2,
+  "fm": true,
+  "keys": [],
+  "zones": []
+ },
+ "3,0": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   57
+  ],
+  "zones": [
+   {
+    "file": "V00_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,1": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   61
+  ],
+  "zones": [
+   {
+    "file": "V01_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,2": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V02_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,3": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   57
+  ],
+  "zones": [
+   {
+    "file": "V03_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,4": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V04_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,5": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V05_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,6": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   61
+  ],
+  "zones": [
+   {
+    "file": "V06_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,7": {
+  "bend": 2,
+  "fm": false,
+  "keys": [
+   58
+  ],
+  "zones": [
+   {
+    "file": "V07_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,8": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V08_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,9": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V09_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,10": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   26,
+   31,
+   35,
+   36
+  ],
+  "zones": [
+   {
+    "file": "V10_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,11": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V11_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,12": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V12_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,13": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V13_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,14": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V14_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,15": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V15_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,16": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V16_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,17": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V17_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,18": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V18_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,19": {
+  "bend": 2,
+  "fm": false,
+  "keys": [],
+  "zones": [
+   {
+    "file": "V19_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": -200,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ },
+ "3,20": {
+  "bend": 12,
+  "fm": false,
+  "keys": [
+   60
+  ],
+  "zones": [
+   {
+    "file": "V20_L0.WAV",
+    "low": 0,
+    "high": 127,
+    "db": 0.0,
+    "pan": 0,
+    "reverb": 0,
+    "attack": 0,
+    "decay": 0,
+    "to": 0.0,
+    "sustain": 0,
+    "release": 26666.666666666664
+   }
+  ]
+ }
+}

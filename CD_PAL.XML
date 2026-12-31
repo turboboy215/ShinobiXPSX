@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- PAL disc. All paths are relative to this folder, so the project can be moved. -->
+<iso_project image_name="SHINOBIX_PAL.bin" cue_sheet="SHINOBIX_PAL.cue" no_xa="0">
+	<!-- mkpsxiso 1.23 writes its own text first and the datapreparer over it. So that name has spaces after it, 128 characters in all -->
+	<track type="data">
+		<identifiers
+			system			="PLAYSTATION"
+			application		="PLAYSTATION"
+			volume			="SHIN_SHINOBIDEN"
+			volumeset		="SHIN_SHINOBIDEN"
+			publisher		="SWIFT"
+			datapreparer		="SWIFT                                                                                                                           "
+			copyright		="SWIFT"
+		/>
+		<license file="LICENSE/LICENSEE.DAT"/>
+		<directory_tree>
+			<file name="system.cnf" type="data" source="SYSTEM.CNF"/>
+			<file name="swes_000.01" type="data" source="PAL.EXE"/>
+			<dir name="hero">
+				<file name="hero.dat" type="data" source="DATA/HERO.DAT"/>
+				<file name="hero.spr" type="data" source="DATA/HERO.SPR"/>
+				<file name="magic.spr" type="data" source="DATA/MAGIC.SPR"/>
+			</dir>
+			<dir name="menu">
+				<file name="menu.dat" type="data" source="DATA/MENU.DAT"/>
+				<file name="demos.dat" type="data" source="DATA/DEMOS.DAT"/>
+				<file name="logos.dat" type="data" source="DATA/LOGOS.DAT"/>
+				<file name="menu.sfx" type="data" source="DATA/MENU.SFX"/>
+				<file name="menu.vb" type="data" source="DATA/MENU.VB"/>
+				<file name="menu.vh" type="data" source="DATA/MENU.VH"/>
+			</dir>
+			<dir name="st11">
+				<file name="st11.seq" type="data" source="DATA/ST11.SEQ"/>
+				<file name="st11.sfx" type="data" source="DATA/ST11.SFX"/>
+				<file name="st11.stg" type="data" source="DATA/ST11.STG"/>
+				<file name="st11.vb" type="data" source="DATA/ST11.VB"/>
+				<file name="st11.vh" type="data" source="DATA/ST11.VH"/>
+			</dir>
+			<dir name="st12">
+				<file name="st12.seq" type="data" source="DATA/ST12.SEQ"/>
+				<file name="st12.sfx" type="data" source="DATA/ST12.SFX"/>
+				<file name="st12.stg" type="data" source="DATA/ST12.STG"/>
+				<file name="st12.vb" type="data" source="DATA/ST12.VB"/>
+				<file name="st12.vh" type="data" source="DATA/ST12.VH"/>
+			</dir>
+			<dir name="st21">
+				<file name="st21.seq" type="data" source="DATA/ST21.SEQ"/>
+				<file name="st21b.seq" type="data" source="DATA/ST21B.SEQ"/>
+				<file name="st21.sfx" type="data" source="DATA/ST21.SFX"/>
+				<file name="st21.stg" type="data" source="DATA/ST21.STG"/>
+				<file name="st21.vb" type="data" source="DATA/ST21.VB"/>
+				<file name="st21.vh" type="data" source="DATA/ST21.VH"/>
+			</dir>
+			<dir name="st22">
+				<file name="st22.seq" type="data" source="DATA/ST22.SEQ"/>
+				<file name="st22.sfx" type="data" source="DATA/ST22.SFX"/>
+				<file name="st22.stg" type="data" source="DATA/ST22.STG"/>
+				<file name="st22.vb" type="data" source="DATA/ST22.VB"/>
+				<file name="st22.vh" type="data" source="DATA/ST22.VH"/>
+			</dir>
+			<dir name="st23">
+				<file name="st23.seq" type="data" source="DATA/ST23.SEQ"/>
+				<file name="st23.sfx" type="data" source="DATA/ST23.SFX"/>
+				<file name="st23.vb" type="data" source="DATA/ST23.VB"/>
+				<file name="st23.vh" type="data" source="DATA/ST23.VH"/>
+			</dir>
+			<dir name="st31">
+				<file name="st31.seq" type="data" source="DATA/ST31.SEQ"/>
+				<file name="st31.sfx" type="data" source="DATA/ST31.SFX"/>
+				<file name="st31.stg" type="data" source="DATA/ST31.STG"/>
+				<file name="st31.vb" type="data" source="DATA/ST31.VB"/>
+				<file name="st31.vh" type="data" source="DATA/ST31.VH"/>
+			</dir>
+			<dir name="st32">
+				<file name="st32.seq" type="data" source="DATA/ST32.SEQ"/>
+				<file name="st32.sfx" type="data" source="DATA/ST32.SFX"/>
+				<file name="st32.stg" type="data" source="DATA/ST32.STG"/>
+				<file name="st32.vb" type="data" source="DATA/ST32.VB"/>
+				<file name="st32.vh" type="data" source="DATA/ST32.VH"/>
+			</dir>
+			<dir name="st41">
+				<file name="st41.seq" type="data" source="DATA/ST41.SEQ"/>
+				<file name="st41.sfx" type="data" source="DATA/ST41.SFX"/>
+				<file name="st41.stg" type="data" source="DATA/ST41.STG"/>
+				<file name="st41.vb" type="data" source="DATA/ST41.VB"/>
+				<file name="st41.vh" type="data" source="DATA/ST41.VH"/>
+			</dir>
+			<dir name="st42">
+				<file name="st42.seq" type="data" source="DATA/ST42.SEQ"/>
+				<file name="st42.sfx" type="data" source="DATA/ST42.SFX"/>
+				<file name="st42.stg" type="data" source="DATA/ST42.STG"/>
+				<file name="st42.vb" type="data" source="DATA/ST42.VB"/>
+				<file name="st42.vh" type="data" source="DATA/ST42.VH"/>
+			</dir>
+			<dir name="st51">
+				<file name="st51.seq" type="data" source="DATA/ST51.SEQ"/>
+				<file name="st51.sfx" type="data" source="DATA/ST51.SFX"/>
+				<file name="st51.stg" type="data" source="DATA/ST51.STG"/>
+				<file name="st51.vb" type="data" source="DATA/ST51.VB"/>
+				<file name="st51.vh" type="data" source="DATA/ST51.VH"/>
+			</dir>
+			<dir name="st52">
+				<file name="st52.seq" type="data" source="DATA/ST52.SEQ"/>
+				<file name="st52.sfx" type="data" source="DATA/ST52.SFX"/>
+				<file name="st52.stg" type="data" source="DATA/ST52.STG"/>
+				<file name="st52.vb" type="data" source="DATA/ST52.VB"/>
+				<file name="st52.vh" type="data" source="DATA/ST52.VH"/>
+			</dir>
+			<dir name="st61">
+				<file name="st61.seq" type="data" source="DATA/ST61.SEQ"/>
+				<file name="st61.sfx" type="data" source="DATA/ST61.SFX"/>
+				<file name="st61.stg" type="data" source="DATA/ST61.STG"/>
+				<file name="st61.vb" type="data" source="DATA/ST61.VB"/>
+				<file name="st61.vh" type="data" source="DATA/ST61.VH"/>
+			</dir>
+			<dir name="st62">
+				<file name="st62.seq" type="data" source="DATA/ST62.SEQ"/>
+				<file name="st62.sfx" type="data" source="DATA/ST62.SFX"/>
+				<file name="st62.stg" type="data" source="DATA/ST62.STG"/>
+				<file name="st62.vb" type="data" source="DATA/ST62.VB"/>
+				<file name="st62.vh" type="data" source="DATA/ST62.VH"/>
+			</dir>
+			<dir name="st71">
+				<file name="st71.seq" type="data" source="DATA/ST71.SEQ"/>
+				<file name="st71.sfx" type="data" source="DATA/ST71.SFX"/>
+				<file name="st71.stg" type="data" source="DATA/ST71.STG"/>
+				<file name="st71.vb" type="data" source="DATA/ST71.VB"/>
+				<file name="st71.vh" type="data" source="DATA/ST71.VH"/>
+			</dir>
+			<dir name="st72">
+				<file name="st72.stg" type="data" source="DATA/ST72.STG"/>
+				<file name="st72.seq" type="data" source="DATA/ST72.SEQ"/>
+				<file name="st72.sfx" type="data" source="DATA/ST72.SFX"/>
+				<file name="st72.vb" type="data" source="DATA/ST72.VB"/>
+				<file name="st72.vh" type="data" source="DATA/ST72.VH"/>
+			</dir>
+			<dir name="st81">
+				<file name="st81.seq" type="data" source="DATA/ST81.SEQ"/>
+				<file name="st81.sfx" type="data" source="DATA/ST81.SFX"/>
+				<file name="st81.stg" type="data" source="DATA/ST81.STG"/>
+				<file name="st81.vb" type="data" source="DATA/ST81.VB"/>
+				<file name="st81.vh" type="data" source="DATA/ST81.VH"/>
+			</dir>
+			<dir name="st82">
+				<file name="st82.seq" type="data" source="DATA/ST82.SEQ"/>
+				<file name="st82.sfx" type="data" source="DATA/ST82.SFX"/>
+				<file name="st82.stg" type="data" source="DATA/ST82.STG"/>
+				<file name="st82.vb" type="data" source="DATA/ST82.VB"/>
+				<file name="st82.vh" type="data" source="DATA/ST82.VH"/>
+			</dir>
+			<dir name="st91">
+				<file name="st91.seq" type="data" source="DATA/ST91.SEQ"/>
+				<file name="st91.sfx" type="data" source="DATA/ST91.SFX"/>
+				<file name="st91.stg" type="data" source="DATA/ST91.STG"/>
+				<file name="st91.vb" type="data" source="DATA/ST91.VB"/>
+				<file name="st91.vh" type="data" source="DATA/ST91.VH"/>
+			</dir>
+			<dir name="st92">
+				<file name="st92.seq" type="data" source="DATA/ST92.SEQ"/>
+				<file name="st92.sfx" type="data" source="DATA/ST92.SFX"/>
+				<file name="st92.stg" type="data" source="DATA/ST92.STG"/>
+				<file name="st92n.stg" type="data" source="DATA/ST92N.STG"/>
+				<file name="st92.vb" type="data" source="DATA/ST92.VB"/>
+				<file name="st92.vh" type="data" source="DATA/ST92.VH"/>
+			</dir>
+			<dir name="movies">
+				<file name="opening.str" type="str" source="MOVIES/OPENING.STR"/>
+				<file name="title.str" type="str" source="MOVIES/TITLE.STR"/>
+				<file name="toujyou.str" type="str" source="MOVIES/TOUJYOU.STR"/>
+				<file name="stgstrt1.str" type="str" source="MOVIES/STGSTRT1.STR"/>
+				<file name="demo_1.str" type="str" source="MOVIES/DEMO_1.STR"/>
+				<file name="stgstrt2.str" type="str" source="MOVIES/STGSTRT2.STR"/>
+				<file name="demo_2.str" type="str" source="MOVIES/DEMO_2.STR"/>
+				<file name="stgstrt3.str" type="str" source="MOVIES/STGSTRT3.STR"/>
+				<file name="demo_3.str" type="str" source="MOVIES/DEMO_3.STR"/>
+				<file name="stgstrt4.str" type="str" source="MOVIES/STGSTRT4.STR"/>
+				<file name="demo_4.str" type="str" source="MOVIES/DEMO_4.STR"/>
+				<file name="stgstrt5.str" type="str" source="MOVIES/STGSTRT5.STR"/>
+				<file name="demo_5.str" type="str" source="MOVIES/DEMO_5.STR"/>
+				<file name="stgstrt6.str" type="str" source="MOVIES/STGSTRT6.STR"/>
+				<file name="demo_6.str" type="str" source="MOVIES/DEMO_6.STR"/>
+				<file name="stgstrt7.str" type="str" source="MOVIES/STGSTRT7.STR"/>
+				<file name="demo_7.str" type="str" source="MOVIES/DEMO_7.STR"/>
+				<file name="demo_8.str" type="str" source="MOVIES/DEMO_8.STR"/>
+				<file name="stgstrt8.str" type="str" source="MOVIES/STGSTRT8.STR"/>
+				<file name="demo_9.str" type="str" source="MOVIES/DEMO_9.STR"/>
+				<file name="stgstrt9.str" type="str" source="MOVIES/STGSTRT9.STR"/>
+				<file name="demo_10.str" type="str" source="MOVIES/DEMO_10.STR"/>
+				<file name="ending.str" type="str" source="MOVIES/ENDING.STR"/>
+				<file name="gameover.str" type="str" source="MOVIES/GAMEOVER.STR"/>
+				<file name="cntcount.str" type="str" source="MOVIES/CNTCOUNT.STR"/>
+				<file name="continue.str" type="str" source="MOVIES/CONTINUE.STR"/>
+			</dir>
+			<dummy sectors="1024"/>
+		</directory_tree>
+	</track>
+	<!-- the original's music for the title and the ending -->
+	<track type="audio" source="extracted/cdda/TRACK02.WAV"/>
+	<track type="audio" source="extracted/cdda/TRACK03.WAV"/>
+</iso_project>

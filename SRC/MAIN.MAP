@@ -1,0 +1,10 @@
+
+    Start     Stop   Length      Obj Group            Section name
+ 80010000 80012887 00002888 80010000 text             .rdata
+ 80012888 800819CB 0006F144 80012888 text             .text
+ 800819CC 80087207 0000583C 800819CC text             .data
+ 80087208 80087653 0000044C 80087208 text             .sdata
+ 80087658 80087C0B 000005B4 80087658 bss              .sbss
+ 80087C10 801FBE37 00174228 80087C10 bss              .bss
+
+Program entry point : 00000000
