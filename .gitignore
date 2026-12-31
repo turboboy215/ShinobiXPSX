@@ -1,8 +1,7 @@
 ## Visual Studio build output and user files (from GitHub's VisualStudio.gitignore)
-[Cc]converted/
+[Cc]onverted/
 [Dd]ATA/
 [Ee]xtracted/
-[Cc]converted/
 [Ll]ICENSE
 [Mm]ovies
 [Tt]EMP
