@@ -6,6 +6,7 @@
 [Mm]ovies
 [Tt]EMP
 *.exe
+*.EXE
 README.TXT
 RUN.BAT
 SHINOBIX_PAL.bin
