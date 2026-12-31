@@ -5,6 +5,7 @@
 [Ll]ICENSE
 [Mm]ovies
 [Tt]EMP
+*.exe
 README.TXT
 RUN.BAT
 SHINOBIX_PAL.bin
